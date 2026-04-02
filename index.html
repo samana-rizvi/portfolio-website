@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER START -->
+    <nav class="navbar navbar-expand-lg custom-navbar">
+      <div class="container">
+        <a class="navbar-brand custom-padding" href="#" style="color: white">
+          Portfolio</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavAltMarkup"
+          aria-controls="navbarNavAltMarkup"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ms-auto">
+            <a class="nav-link" href="#home">Home</a>
+            <a class="nav-link" href="#about">About</a>
+            <a class="nav-link" href="#skill">Skills</a>
+            <a class="nav-link" href="#contact">Contact</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- HEADER END -->
+
+    <!-- HOME SECTION START -->
+    <main id="home">
+      <section class="hero">
+        <video autoplay muted loop playsinline preload="auto" class="bg-video">
+          <source src="video/home-video.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-content">
+          Hi, My name is <span class="color">Samana </span>
+          <div>and I am a passionate</div>
+          <span id="element"></span>
+        </div>
+      </section>
+    </main>
+    <!-- HOME SECTION END -->
+
+    <!-- ABOUT SECTION START -->
+    <main class="about" id="about">
+      <div class="about1">
+        <img src="images/about2.jpg" alt="" width="" />
+      </div>
+
+      <div class="about2">
+        <h1>Overview</h1>
+
+        <p class="para1">
+          I build digital experiences that feel as good as they look.
+        </p>
+
+        <p>
+          I’m Samana Rizvi, a Frontend Developer dedicated to the art of clean
+          code and responsive design. From the first line of CSS to the final
+          interactive flourish, I focus on building fast, user-centric websites
+          that bridge the gap between complex logic and beautiful aesthetics.
+        </p>
+
+        <a href="#contact"><button>Hire Me</button></a>
+        <a href="resume/Resume.pdf" download
+          ><button>Download Resume</button></a
+        >
+      </div>
+    </main>
+    <!-- ABOUT SECTION END -->
+
+    <!-- SKILLS SECTION START -->
+
+    <section class="skills" id="skill">
+      <h2 class="skills-title">My Skills</h2>
+
+      <div class="skills-container">
+        <div class="skill-card">
+          <h3>HTML</h3>
+          <p>Semantic & SEO Friendly Markup</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>CSS</h3>
+          <p>Responsive & Modern Styling</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>JavaScript</h3>
+          <p>Interactive Web Features</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Bootstrap</h3>
+          <p>Responsive & Mobile-First</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Wordpress</h3>
+          <p>Website & Blog Builder</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>GitHub</h3>
+          <p>Code Management & Collaboration</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Ms Office</h3>
+          <p>Includes Word, Excel & PowerPoint</p>
+        </div>
+      </div>
+    </section>
+    <!-- SKILLS SECTION END -->
+
+    <!-- CONTACT SECTION START -->
+    <div class="contact" id="contact">
+      <h1>Contact Me</h1>
+
+      <div class="contact-section">
+        <div class="contact-info">
+          <i class="bi bi-telephone-fill"></i>
+          <h3>Call</h3>
+          <p>00000000000</p>
+        </div>
+
+        <div class="contact-info">
+          <i class="bi bi-envelope-at-fill"></i>
+          <h3>Email</h3>
+          <a
+            href="https://mail.google.com/mail/?view=cm&to=yourname@email.com"
+            target="_blank"
+          >
+            yourname@email.com
+          </a>
+        </div>
+
+        <div class="contact-info">
+          <i class="bi bi-linkedin"></i>
+          <h3>Connect on LinkedIn</h3>
+          <p>
+            <a
+              href="https://www.linkedin.com/in/samana-rizvi-6b9144394/"
+              target="_blank"
+              >View LinkedIn Profile</a
+            >
+          </p>
+        </div>
+      </div>
+    </div>
+    <!-- CONTACT SECTION END -->
+
+    <!-- FOOTER SECTION START -->
+    <footer><p>© 2026 Samana Rizvi. All Rights Reserved.</p></footer>
+    <!-- FOOTER SECTION END -->
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+      var typed = new Typed("#element", {
+        strings: ["Web Developer"],
+        typeSpeed: 80,
+      });
+    </script>
+  </body>
+</html>
